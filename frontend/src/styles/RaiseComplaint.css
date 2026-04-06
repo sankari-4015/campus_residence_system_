@@ -1,0 +1,168 @@
+.complaint-form {
+  max-width: 600px;
+  background: #f7ebde;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.complaint-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.complaint-form select,
+.complaint-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.complaint-form button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #3d332a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.complaint-form button:hover {
+  background: #5a4a3a;
+}
+
+/* Complaint List */
+.complaint-list {
+  margin-top: 40px;
+}
+
+.complaint-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+.complaint-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.category {
+  font-weight: bold;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.status.pending {
+  background: #ffe0e0;
+  color: red;
+}
+
+.status.resolved {
+  background: #e0ffe0;
+  color: green;
+}
+
+.no-complaint {
+  color: #777;
+}
+/* Table Card */
+.table-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+/* Table */
+.complaint-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.complaint-table thead {
+  background-color: #f4f6f9;
+}
+
+.complaint-table th,
+.complaint-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.complaint-table th {
+  font-weight: 600;
+  color: #333;
+}
+
+.complaint-table tbody tr:hover {
+  background-color: #f9fafc;
+}
+
+/* Badges */
+.badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Status Colors */
+.badge.pending {
+  background-color: #ffe5e5;
+  color: #d63031;
+}
+
+.badge.completed {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.badge.resolved {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+/* Approve Button */
+.approve-btn {
+  padding: 6px 12px;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.approve-btn:hover {
+  background-color: #1b5e20;
+}
+
+/* Approved Label */
+.approved-label {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+/* Empty */
+.no-complaint {
+  margin-top: 15px;
+  color: #777;
+}
